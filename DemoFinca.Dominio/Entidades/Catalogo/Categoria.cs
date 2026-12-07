@@ -1,5 +1,5 @@
 ﻿namespace DemoFinca.Dominio.Entidades;
-// Grupo o categoria de lo los productos 
+// Grupo o categoria de los productos 
 
 public class Categoria
 {
@@ -22,7 +22,7 @@ public class Categoria
 
 
     // validar que los nombres sean entre 2 y 60 
-    public string? Validar ()
+    public string? Validar()
     {
         if (Nombre.Length < 2 || Nombre.Length > 60)
             return "El nombre de la categoria debe tener entre 2 y 60 letras.";
